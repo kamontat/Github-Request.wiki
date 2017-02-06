@@ -15,6 +15,7 @@ you can folk this program by click folk button in this [page]((https://github.co
 
 
 #### Command
-most of command that you can use is in this link: [link](https://github.com/kamontat/Github-Request/wiki/Java-Document)
+most of command that you can use in this program such as run test build etc. 
+This link: https://github.com/kamontat/Github-Request/wiki/Java-Document
 #### Java Document
 link: https://github.com/kamontat/Github-Request/wiki/Java-Document
