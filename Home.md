@@ -14,3 +14,4 @@ I create this program to managing many repository in many GitHub user.
 #### Command
 
 #### Java Document
+link: https://github.com/kamontat/Github-Request/wiki/Java-Document
