@@ -1,9 +1,10 @@
-# Command
-
+# Main Command
 - `./gradlew <command>` (in linux or macOS)
     - you can add `-q` to remove unnecessary output
 - `gradlew <command>` (in window)
     - you can add `-q` to remove unnecessary output  
+
+***
 
 ## Build Setup
 - `init` - Initializes a new Gradle build. (NO NEED)
